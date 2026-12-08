@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T00:05:30+00:00",
+  "generated_at": "2026-12-08T06:03:13+00:00",
   "last_success_date_key": "20261203",
   "last_run": {
-    "id": 292,
-    "started_at": "2026-12-07T00:05:29+00:00",
-    "finished_at": "2026-12-07T00:05:30+00:00",
-    "duration_ms": 1210,
+    "id": 293,
+    "started_at": "2026-12-08T06:03:12+00:00",
+    "finished_at": "2026-12-08T06:03:13+00:00",
+    "duration_ms": 1237,
     "status": "duplicate_db",
     "date_key": "20261203",
     "stop_reason": "Already processed (SQLite)",
