@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-09T03:35:47+00:00",
+  "generated_at": "2026-12-10T07:31:37+00:00",
   "runs": [
+    {
+      "id": 295,
+      "started_at": "2026-12-10T07:31:33+00:00",
+      "finished_at": "2026-12-10T07:31:37+00:00",
+      "duration_ms": 3794,
+      "status": "uploaded",
+      "date_key": "20261208",
+      "stop_reason": "Uploaded successfully",
+      "error_message": null,
+      "dropbox_path": "/Renovis/ESCO daily data/20261208.pdf"
+    },
     {
       "id": 294,
       "started_at": "2026-12-09T03:35:44+00:00",
@@ -1089,17 +1100,6 @@
       "stop_reason": "Uploaded successfully",
       "error_message": null,
       "dropbox_path": "/Renovis/ESCO daily data/20260830.pdf"
-    },
-    {
-      "id": 195,
-      "started_at": "2026-08-30T20:57:50+00:00",
-      "finished_at": "2026-08-30T20:57:52+00:00",
-      "duration_ms": 2084,
-      "status": "duplicate_db",
-      "date_key": "20260826",
-      "stop_reason": "Already processed (SQLite)",
-      "error_message": null,
-      "dropbox_path": "/Renovis/ESCO daily data/20260826.pdf"
     }
   ]
 }
