@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T01:45:22+00:00",
+  "generated_at": "2026-12-29T23:26:01+00:00",
   "last_success_date_key": "20261227",
   "last_run": {
-    "id": 314,
-    "started_at": "2026-12-29T01:45:19+00:00",
-    "finished_at": "2026-12-29T01:45:22+00:00",
-    "duration_ms": 3701,
-    "status": "uploaded",
+    "id": 315,
+    "started_at": "2026-12-29T23:26:00+00:00",
+    "finished_at": "2026-12-29T23:26:01+00:00",
+    "duration_ms": 1637,
+    "status": "duplicate_db",
     "date_key": "20261227",
-    "stop_reason": "Uploaded successfully",
+    "stop_reason": "Already processed (SQLite)",
     "error_message": null,
     "dropbox_path": "/Renovis/ESCO daily data/20261227.pdf"
   }
